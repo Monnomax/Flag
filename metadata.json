@@ -1,0 +1,8 @@
+{
+  "name": "Flag Keyboard Indicator",
+  "description": "Замінює текстовий індикатор розкладки клавіатури на прапорці.",
+  "uuid": "flags@local",
+  "settings-schema": "org.gnome.shell.extensions.flags",
+  "shell-version": ["45", "46", "47", "48", "49", "50"],
+  "url": ""
+}

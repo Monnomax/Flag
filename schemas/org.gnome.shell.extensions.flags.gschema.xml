@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+    <schema id="org.gnome.shell.extensions.flags"
+        path="/org/gnome/shell/extensions/flags/">
+        <key name="panel-size" type="i">
+            <default>13</default>
+            <summary>Розмір прапорця на панелі</summary>
+        </key>
+        <key name="menu-size" type="i">
+            <default>10</default>
+            <summary>Розмір прапорця у меню</summary>
+        </key>
+        <key name="supported-languages" type="as">
+            <default>['en', 'uk', 'de', 'fr', 'es', 'it', 'pl']</default>
+            <summary>Список підтримуваних мов</summary>
+        </key>
+        <key name="panel-margin-left" type="i">
+            <default>8</default>
+            <summary>Лівий відступ на панелі (px)</summary>
+        </key>
+        <key name="panel-margin-right" type="i">
+            <default>8</default>
+            <summary>Правий відступ на панелі (px)</summary>
+        </key>
+        <key name="menu-margin-left" type="i">
+            <default>5</default>
+            <summary>Лівий відступ у меню (px)</summary>
+        </key>
+        <key name="menu-margin-right" type="i">
+            <default>5</default>
+            <summary>Правий відступ у меню (px)</summary>
+        </key>
+    </schema>
+</schemalist>
